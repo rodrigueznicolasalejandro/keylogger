@@ -64,7 +64,7 @@ class KeyLogger:
         self.root.title("KeyLogger")
         self.root.geometry("480x480")
         
-        self.logfile = os.path.abspath("keylogger.txt")
+        self.logfile = os.path.abspath("log.txt")
         self.listening = False
         self.listener = None
         self.stop_flag = threading.Event()
